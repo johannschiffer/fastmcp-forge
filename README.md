@@ -1,5 +1,7 @@
 # fastmcp-forge
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johannschiffer-fastmcp-forge-d51fa974/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johannschiffer-fastmcp-forge-d51fa974)
+
 [![PyPI version](https://img.shields.io/pypi/v/fastmcp-forge.svg)](https://pypi.org/project/fastmcp-forge/)
 [![CI](https://github.com/johannschiffer/fastmcp-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/johannschiffer/fastmcp-forge/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
